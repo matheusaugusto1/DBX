@@ -1,0 +1,81 @@
+2025-11-03 07:29:26,937 - INFO - --- INICIANDO ORQUESTRAÇÃO DE NESTING (ESTRATÉGIA OTIMIZADA) PARA ESPESSURA 2.0mm ---
+2025-11-03 07:29:26,938 - INFO - Ordenando 2 tipos de peças por área para otimização.
+2025-11-03 07:29:26,938 - INFO - Iniciando cálculo de corte para 2 tipos de peças em 200 bins disponíveis.
+2025-11-03 07:29:26,938 - INFO - --- TENTATIVA COM 1 CHAPAS ---
+2025-11-03 07:29:26,989 - INFO - --- TENTATIVA COM 2 CHAPAS ---
+2025-11-03 07:29:27,081 - INFO - --- TENTATIVA COM 3 CHAPAS ---
+2025-11-03 07:29:27,217 - INFO - --- TENTATIVA COM 4 CHAPAS ---
+2025-11-03 07:29:27,400 - INFO - --- TENTATIVA COM 5 CHAPAS ---
+2025-11-03 07:29:27,628 - INFO - --- TENTATIVA COM 6 CHAPAS ---
+2025-11-03 07:29:27,901 - INFO - --- TENTATIVA COM 7 CHAPAS ---
+2025-11-03 07:29:28,210 - INFO - --- TENTATIVA COM 8 CHAPAS ---
+2025-11-03 07:29:28,557 - INFO - --- TENTATIVA COM 9 CHAPAS ---
+2025-11-03 07:29:28,939 - INFO - --- TENTATIVA COM 10 CHAPAS ---
+2025-11-03 07:29:29,353 - INFO - --- TENTATIVA COM 11 CHAPAS ---
+2025-11-03 07:29:29,798 - INFO - --- TENTATIVA COM 12 CHAPAS ---
+2025-11-03 07:29:29,816 - INFO - SUCESSO! Algoritmo 'MaxRectsBssf' conseguiu alocar todas as peças em 12 chapas.
+2025-11-03 07:29:29,817 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,817 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 0 sobras válidas.
+2025-11-03 07:29:29,817 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,817 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,818 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,818 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,818 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,818 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,836 - INFO - SUCESSO! Algoritmo 'MaxRectsBaf' conseguiu alocar todas as peças em 12 chapas.
+2025-11-03 07:29:29,836 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,836 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,836 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,836 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 3 sobras válidas.
+2025-11-03 07:29:29,837 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,837 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,837 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,837 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,859 - INFO - SUCESSO! Algoritmo 'MaxRectsBlsf' conseguiu alocar todas as peças em 12 chapas.
+2025-11-03 07:29:29,859 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,859 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 1 sobras válidas.
+2025-11-03 07:29:29,859 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,859 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,859 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,859 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 3 sobras válidas.
+2025-11-03 07:29:29,860 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,860 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 14 sobras válidas.
+2025-11-03 07:29:29,950 - INFO - SUCESSO! Algoritmo 'SkylineBl' conseguiu alocar todas as peças em 12 chapas.
+2025-11-03 07:29:29,950 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,950 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 1 sobras válidas.
+2025-11-03 07:29:29,950 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,950 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,950 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,951 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:29,951 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:29,951 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 3 sobras válidas.
+2025-11-03 07:29:30,054 - INFO - SUCESSO! Algoritmo 'SkylineMwf' conseguiu alocar todas as peças em 12 chapas.
+2025-11-03 07:29:30,055 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,055 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 0 sobras válidas.
+2025-11-03 07:29:30,055 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,055 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:30,055 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,055 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:30,055 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,055 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:30,153 - INFO - SUCESSO! Algoritmo 'SkylineBlWm' conseguiu alocar todas as peças em 12 chapas.
+2025-11-03 07:29:30,154 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,154 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 1 sobras válidas.
+2025-11-03 07:29:30,154 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,154 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:30,154 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,154 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:30,155 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,155 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 3 sobras válidas.
+2025-11-03 07:29:30,283 - INFO - SUCESSO! Algoritmo 'SkylineMwfl' conseguiu alocar todas as peças em 12 chapas.
+2025-11-03 07:29:30,284 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,284 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 1 sobras válidas.
+2025-11-03 07:29:30,284 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,284 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:30,284 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,284 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:30,285 - DEBUG - Iniciando 'encontrar_sobras' com algoritmo de varredura (Scanline).
+2025-11-03 07:29:30,285 - DEBUG - Finalizado 'encontrar_sobras' (Scanline). Encontradas 2 sobras válidas.
+2025-11-03 07:29:30,285 - INFO - Encontrado o número mínimo de chapas: 12. Selecionando a melhor solução.
+2025-11-03 07:29:30,285 - INFO - Cálculo finalizado. Melhor resultado: 12 chapas, 74.72% de aproveitamento.
+2025-11-03 07:29:30,286 - INFO - --- ORQUESTRAÇÃO OTIMIZADA FINALIZADA ---

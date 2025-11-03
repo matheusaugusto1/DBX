@@ -1,0 +1,1280 @@
+{
+    "123456": {
+        "project_number": "123456",
+        "save_date": "22/09/2025 14:53:15",
+        "pieces": [
+            {
+                "nome_arquivo": "DES1",
+                "forma": "rectangle",
+                "espessura": 2.0,
+                "qtd": 100.0,
+                "largura": 200.0,
+                "altura": 300.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "123456"
+            },
+            {
+                "nome_arquivo": "DES2",
+                "forma": "rectangle",
+                "espessura": 3.0,
+                "qtd": 100.0,
+                "largura": 300.0,
+                "altura": 300.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "123456"
+            },
+            {
+                "nome_arquivo": "DES3",
+                "forma": "rectangle",
+                "espessura": 4.75,
+                "qtd": 200.0,
+                "largura": 300.0,
+                "altura": 300.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 15.0,
+                        "x": 35.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 265.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 265.0,
+                        "y": 265.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 35.0,
+                        "y": 265.0
+                    }
+                ],
+                "project_number": "123456"
+            }
+        ]
+    },
+    "1875": {
+        "project_number": "1875",
+        "save_date": "01/10/2025 09:49:48",
+        "pieces": [
+            {
+                "nome_arquivo": "1875_DES1811_6.35",
+                "forma": "rectangle",
+                "espessura": 6.35,
+                "qtd": 26.0,
+                "largura": 300.0,
+                "altura": 300.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1875"
+            },
+            {
+                "nome_arquivo": "1875_DES1812_6.35",
+                "forma": "rectangle",
+                "espessura": 6.35,
+                "qtd": 50.0,
+                "largura": 450.0,
+                "altura": 100.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1875"
+            }
+        ]
+    },
+    "1921": {
+        "project_number": "1921",
+        "save_date": "10/10/2025 08:00:37",
+        "pieces": [
+            {
+                "nome_arquivo": "1921_DES1817_3.00",
+                "forma": "rectangle",
+                "espessura": 3.0,
+                "qtd": 140.0,
+                "largura": 160.0,
+                "altura": 160.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 10.0,
+                        "x": 15.0,
+                        "y": 15.0
+                    },
+                    {
+                        "diam": 10.0,
+                        "x": 145.0,
+                        "y": 15.0
+                    },
+                    {
+                        "diam": 10.0,
+                        "x": 145.0,
+                        "y": 145.0
+                    },
+                    {
+                        "diam": 10.0,
+                        "x": 15.0,
+                        "y": 145.0
+                    },
+                    {
+                        "diam": 25.4,
+                        "x": 80.0,
+                        "y": 80.0
+                    }
+                ],
+                "project_number": "1921"
+            }
+        ]
+    },
+    "1922": {
+        "project_number": "1922",
+        "save_date": "15/10/2025 07:59:19",
+        "pieces": [
+            {
+                "nome_arquivo": "1922_DES1818_12.70",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 1.0,
+                "largura": 220.0,
+                "altura": 220.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 19.04,
+                        "x": 40.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 180.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 180.0,
+                        "y": 180.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 40.0,
+                        "y": 180.0
+                    }
+                ],
+                "project_number": "1922"
+            },
+            {
+                "nome_arquivo": "1922_DES1819_12.70",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 1.0,
+                "largura": 250.0,
+                "altura": 170.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 19.04,
+                        "x": 40.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 210.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 210.0,
+                        "y": 130.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 40.0,
+                        "y": 130.0
+                    }
+                ],
+                "project_number": "1922"
+            },
+            {
+                "nome_arquivo": "1922_DES1820_12.70",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 34.0,
+                "largura": 250.0,
+                "altura": 170.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 18.0,
+                        "x": 40.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 210.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 210.0,
+                        "y": 130.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 40.0,
+                        "y": 130.0
+                    }
+                ],
+                "project_number": "1922"
+            },
+            {
+                "nome_arquivo": "1922_DES1821_12.70",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 169.0,
+                "largura": 220.0,
+                "altura": 220.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 18.0,
+                        "x": 40.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 180.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 180.0,
+                        "y": 180.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 40.0,
+                        "y": 180.0
+                    }
+                ],
+                "project_number": "1922"
+            },
+            {
+                "nome_arquivo": "pp",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 200.0,
+                "largura": 544.0,
+                "altura": 540.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 15.0,
+                        "x": 35.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 509.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 509.0,
+                        "y": 505.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 35.0,
+                        "y": 505.0
+                    }
+                ],
+                "project_number": "1922"
+            },
+            {
+                "nome_arquivo": "Pliukus",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 50.0,
+                "largura": 52.0,
+                "altura": 1000.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1922"
+            },
+            {
+                "nome_arquivo": "Lukus",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 200.0,
+                "largura": 252.0,
+                "altura": 2000.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1922"
+            }
+        ]
+    },
+    "1923": {
+        "project_number": "1923",
+        "save_date": "10/10/2025 08:49:51",
+        "pieces": [
+            {
+                "nome_arquivo": "1923_DES1822_2.00",
+                "forma": "rectangle",
+                "espessura": 2.0,
+                "qtd": 200.0,
+                "largura": 220.0,
+                "altura": 120.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 7.0,
+                        "x": 35.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 7.0,
+                        "x": 185.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 7.0,
+                        "x": 185.0,
+                        "y": 85.0
+                    },
+                    {
+                        "diam": 7.0,
+                        "x": 35.0,
+                        "y": 85.0
+                    },
+                    {
+                        "diam": 7.0,
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    {
+                        "diam": 7.0,
+                        "x": 120.0,
+                        "y": 120.0
+                    },
+                    {
+                        "diam": 7.0,
+                        "x": 50.0,
+                        "y": 50.0
+                    },
+                    {
+                        "diam": 7.0,
+                        "x": 60.0,
+                        "y": 60.0
+                    }
+                ],
+                "project_number": "1923"
+            }
+        ]
+    },
+    "1916": {
+        "project_number": "1916",
+        "save_date": "10/10/2025 09:16:50",
+        "pieces": [
+            {
+                "nome_arquivo": "1916_VDS229_15.88",
+                "forma": "rectangle",
+                "espessura": 15.88,
+                "qtd": 6.0,
+                "largura": 456.0,
+                "altura": 355.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1916"
+            }
+        ]
+    },
+    "1924": {
+        "project_number": "1924",
+        "save_date": "10/10/2025 09:33:30",
+        "pieces": [
+            {
+                "nome_arquivo": "1924_DES1824_12.70",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 54.0,
+                "largura": 100.0,
+                "altura": 200.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 13.0,
+                        "x": 25.0,
+                        "y": 25.0
+                    },
+                    {
+                        "diam": 13.0,
+                        "x": 75.0,
+                        "y": 25.0
+                    },
+                    {
+                        "diam": 13.0,
+                        "x": 75.0,
+                        "y": 175.0
+                    },
+                    {
+                        "diam": 13.0,
+                        "x": 25.0,
+                        "y": 175.0
+                    },
+                    {
+                        "diam": 13.0,
+                        "x": 25.0,
+                        "y": 76.0
+                    },
+                    {
+                        "diam": 13.0,
+                        "x": 25.0,
+                        "y": 125.0
+                    },
+                    {
+                        "diam": 13.0,
+                        "x": 75.0,
+                        "y": 76.0
+                    },
+                    {
+                        "diam": 13.0,
+                        "x": 75.0,
+                        "y": 125.0
+                    }
+                ],
+                "project_number": "1924"
+            },
+            {
+                "nome_arquivo": "1924_DES1823_3.00",
+                "forma": "rectangle",
+                "espessura": 3.0,
+                "qtd": 144.0,
+                "largura": 102.0,
+                "altura": 185.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 13.0,
+                        "x": 25.0,
+                        "y": 25.0
+                    },
+                    {
+                        "diam": 13.0,
+                        "x": 77.0,
+                        "y": 25.0
+                    }
+                ],
+                "project_number": "1924"
+            }
+        ]
+    },
+    "1925": {
+        "project_number": "1925",
+        "save_date": "10/10/2025 10:07:52",
+        "pieces": [
+            {
+                "nome_arquivo": "DES1825-plasma-c-dobra",
+                "forma": "rectangle",
+                "espessura": 2.0,
+                "qtd": 1.0,
+                "largura": 1.0,
+                "altura": 1.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1925"
+            }
+        ]
+    },
+    "1926": {
+        "project_number": "1926",
+        "save_date": "10/10/2025 10:24:46",
+        "pieces": [
+            {
+                "nome_arquivo": "1926_DES1826_1.50",
+                "forma": "rectangle",
+                "espessura": 1.5,
+                "qtd": 1.0,
+                "largura": 3830.0,
+                "altura": 464.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1926"
+            },
+            {
+                "nome_arquivo": "1926_DES1827_1.50",
+                "forma": "rectangle",
+                "espessura": 1.5,
+                "qtd": 1.0,
+                "largura": 730.0,
+                "altura": 464.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1926"
+            },
+            {
+                "nome_arquivo": "1926_DES1828_1.50",
+                "forma": "rectangle",
+                "espessura": 1.5,
+                "qtd": 4.0,
+                "largura": 530.0,
+                "altura": 730.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1926"
+            }
+        ]
+    },
+    "1927": {
+        "project_number": "1927",
+        "save_date": "10/10/2025 11:34:04",
+        "pieces": [
+            {
+                "nome_arquivo": "1927_DES1830_12.70",
+                "forma": "rectangle",
+                "espessura": 12.7,
+                "qtd": 4.0,
+                "largura": 470.0,
+                "altura": 360.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 18.0,
+                        "x": 40.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 430.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 430.0,
+                        "y": 320.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 40.0,
+                        "y": 320.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 170.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 300.0,
+                        "y": 40.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 170.0,
+                        "y": 320.0
+                    },
+                    {
+                        "diam": 18.0,
+                        "x": 300.0,
+                        "y": 320.0
+                    }
+                ],
+                "project_number": "1927"
+            }
+        ]
+    },
+    "40028922": {
+        "project_number": "40028922",
+        "save_date": "15/10/2025 09:00:02",
+        "pieces": [
+            {
+                "nome_arquivo": "Plumbo",
+                "forma": "rectangle",
+                "espessura": 2.0,
+                "qtd": 100.0,
+                "largura": 56.0,
+                "altura": 2000.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "40028922"
+            },
+            {
+                "nome_arquivo": "Plumbo2",
+                "forma": "rectangle",
+                "espessura": 2.0,
+                "qtd": 100.0,
+                "largura": 100.0,
+                "altura": 1000.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 15.0,
+                        "x": 15.0,
+                        "y": 15.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 85.0,
+                        "y": 15.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 85.0,
+                        "y": 985.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 15.0,
+                        "y": 985.0
+                    }
+                ],
+                "project_number": "40028922"
+            },
+            {
+                "nome_arquivo": "Plumbo3",
+                "forma": "rectangle",
+                "espessura": 2.0,
+                "qtd": 300.0,
+                "largura": 500.0,
+                "altura": 500.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 15.0,
+                        "x": 35.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 465.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 465.0,
+                        "y": 465.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 35.0,
+                        "y": 465.0
+                    }
+                ],
+                "project_number": "40028922"
+            },
+            {
+                "nome_arquivo": "Plumbo4",
+                "forma": "rectangle",
+                "espessura": 2.0,
+                "qtd": 50.0,
+                "largura": 152.0,
+                "altura": 2500.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 15.0,
+                        "x": 15.0,
+                        "y": 15.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 137.0,
+                        "y": 15.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 137.0,
+                        "y": 2485.0
+                    },
+                    {
+                        "diam": 15.0,
+                        "x": 15.0,
+                        "y": 2485.0
+                    }
+                ],
+                "project_number": "40028922"
+            }
+        ]
+    },
+    "1585": {
+        "project_number": "1585",
+        "save_date": "15/10/2025 11:03:13",
+        "pieces": [
+            {
+                "nome_arquivo": "Gloes",
+                "forma": "right_triangle",
+                "espessura": 2.0,
+                "qtd": 100.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 0.0,
+                "rt_base": 200.0,
+                "rt_height": 100.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1585"
+            },
+            {
+                "nome_arquivo": "VDS1837",
+                "forma": "circle",
+                "espessura": 2.0,
+                "qtd": 100.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 150.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1585"
+            },
+            {
+                "nome_arquivo": "VDS1838",
+                "forma": "circle",
+                "espessura": 2.0,
+                "qtd": 20.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 200.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 50.0,
+                        "x": 100.0,
+                        "y": 100.0
+                    }
+                ],
+                "project_number": "1585"
+            },
+            {
+                "nome_arquivo": "VDS1839",
+                "forma": "right_triangle",
+                "espessura": 2.0,
+                "qtd": 100.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 0.0,
+                "rt_base": 300.0,
+                "rt_height": 150.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "project_number": "1585"
+            },
+            {
+                "nome_arquivo": "VDS1842",
+                "forma": "trapezoid",
+                "espessura": 2.0,
+                "qtd": 50.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 200.0,
+                "trapezoid_small_base": 100.0,
+                "trapezoid_height": 150.0,
+                "furos": [],
+                "project_number": "1585"
+            }
+        ]
+    },
+    "555555555": {
+        "project_number": "555555555",
+        "save_date": "15/10/2025 11:11:23",
+        "pieces": [
+            {
+                "nome_arquivo": "VDS1843",
+                "forma": "rectangle",
+                "espessura": 6.35,
+                "qtd": 50.0,
+                "largura": 500.0,
+                "altura": 500.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 30.0,
+                        "x": 35.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 30.0,
+                        "x": 465.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 30.0,
+                        "x": 465.0,
+                        "y": 465.0
+                    },
+                    {
+                        "diam": 30.0,
+                        "x": 35.0,
+                        "y": 465.0
+                    }
+                ],
+                "project_number": "555555555"
+            },
+            {
+                "nome_arquivo": "VDS1844",
+                "forma": "rectangle",
+                "espessura": 6.35,
+                "qtd": 50.0,
+                "largura": 152.0,
+                "altura": 1500.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 20.0,
+                        "x": 20.0,
+                        "y": 20.0
+                    },
+                    {
+                        "diam": 20.0,
+                        "x": 132.0,
+                        "y": 20.0
+                    },
+                    {
+                        "diam": 20.0,
+                        "x": 132.0,
+                        "y": 1480.0
+                    },
+                    {
+                        "diam": 20.0,
+                        "x": 20.0,
+                        "y": 1480.0
+                    }
+                ],
+                "project_number": "555555555"
+            },
+            {
+                "nome_arquivo": "VDS1845",
+                "forma": "rectangle",
+                "espessura": 6.35,
+                "qtd": 500.0,
+                "largura": 452.0,
+                "altura": 2000.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 30.0,
+                        "x": 65.0,
+                        "y": 65.0
+                    },
+                    {
+                        "diam": 30.0,
+                        "x": 387.0,
+                        "y": 65.0
+                    },
+                    {
+                        "diam": 30.0,
+                        "x": 387.0,
+                        "y": 1935.0
+                    },
+                    {
+                        "diam": 30.0,
+                        "x": 65.0,
+                        "y": 1935.0
+                    }
+                ],
+                "project_number": "555555555"
+            },
+            {
+                "nome_arquivo": "VDS1846",
+                "forma": "circle",
+                "espessura": 6.35,
+                "qtd": 100.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 400.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 30.0,
+                        "x": 200.0,
+                        "y": 200.0
+                    }
+                ],
+                "project_number": "555555555"
+            },
+            {
+                "nome_arquivo": "VDS1847",
+                "forma": "right_triangle",
+                "espessura": 6.35,
+                "qtd": 150.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 0.0,
+                "rt_base": 200.0,
+                "rt_height": 150.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 20.0,
+                        "x": 100.0,
+                        "y": 75.0
+                    }
+                ],
+                "project_number": "555555555"
+            },
+            {
+                "nome_arquivo": "VDS1848",
+                "forma": "trapezoid",
+                "espessura": 6.35,
+                "qtd": 50.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 300.0,
+                "trapezoid_small_base": 100.0,
+                "trapezoid_height": 200.0,
+                "furos": [
+                    {
+                        "diam": 20.0,
+                        "x": 150.0,
+                        "y": 100.0
+                    }
+                ],
+                "project_number": "555555555"
+            }
+        ]
+    },
+    "898989898989": {
+        "project_number": "898989898989",
+        "save_date": "15/10/2025 11:50:02",
+        "pieces": [
+            {
+                "nome_arquivo": "VDS1851",
+                "forma": "trapezoid",
+                "espessura": 2.0,
+                "qtd": 100.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 200.0,
+                "trapezoid_small_base": 50.0,
+                "trapezoid_height": 150.0,
+                "furos": [],
+                "project_number": "898989898989"
+            },
+            {
+                "nome_arquivo": "VDS1852",
+                "forma": "trapezoid",
+                "espessura": 2.0,
+                "qtd": 50.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 300.0,
+                "trapezoid_small_base": 100.0,
+                "trapezoid_height": 200.0,
+                "furos": [],
+                "project_number": "898989898989"
+            }
+        ]
+    },
+    "Eduarda - Aproveitamento": {
+        "project_number": "Eduarda - Aproveitamento",
+        "save_date": "16/10/2025 10:12:08",
+        "pieces": [
+            {
+                "nome_arquivo": "Pe\u00e7a 1",
+                "forma": "rectangle",
+                "espessura": 7.94,
+                "qtd": 4.0,
+                "largura": 228.0,
+                "altura": 2300.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "dxf_path": 0.0,
+                "project_number": "Eduarda - Aproveitamento"
+            },
+            {
+                "nome_arquivo": "pe\u00e7a 2",
+                "forma": "rectangle",
+                "espessura": 7.94,
+                "qtd": 1.0,
+                "largura": 288.0,
+                "altura": 3000.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "dxf_path": 0.0,
+                "project_number": "Eduarda - Aproveitamento"
+            },
+            {
+                "nome_arquivo": "Pe\u00e7a 3",
+                "forma": "rectangle",
+                "espessura": 7.94,
+                "qtd": 1.0,
+                "largura": 700.0,
+                "altura": 912.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "dxf_path": 0.0,
+                "project_number": "Eduarda - Aproveitamento"
+            }
+        ]
+    },
+    "ttrt": {
+        "project_number": "ttrt",
+        "save_date": "20/10/2025 07:30:35",
+        "pieces": [
+            {
+                "nome_arquivo": "VDS1859",
+                "forma": "right_triangle",
+                "espessura": 6.35,
+                "qtd": 300.0,
+                "largura": 0.0,
+                "altura": 0.0,
+                "diametro": 0.0,
+                "rt_base": 250.0,
+                "rt_height": 150.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [],
+                "dxf_path": 0.0,
+                "project_number": "ttrt"
+            }
+        ]
+    },
+    "Projeto-TIETE": {
+        "project_number": "Projeto-TIETE",
+        "save_date": "22/10/2025 08:13:28",
+        "pieces": [
+            {
+                "nome_arquivo": "VDS1860",
+                "forma": "rectangle",
+                "espessura": 15.88,
+                "qtd": 10.0,
+                "largura": 400.0,
+                "altura": 400.0,
+                "diametro": 0.0,
+                "rt_base": 0.0,
+                "rt_height": 0.0,
+                "trapezoid_large_base": 0.0,
+                "trapezoid_small_base": 0.0,
+                "trapezoid_height": 0.0,
+                "furos": [
+                    {
+                        "diam": 19.04,
+                        "x": 35.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 365.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 365.0,
+                        "y": 365.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 35.0,
+                        "y": 365.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 200.0,
+                        "y": 35.0
+                    },
+                    {
+                        "diam": 19.04,
+                        "x": 200.0,
+                        "y": 165.0
+                    }
+                ],
+                "dxf_path": 0.0,
+                "project_number": "Projeto-TIETE"
+            }
+        ]
+    }
+}
